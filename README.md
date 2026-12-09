@@ -1,82 +1,58 @@
 # 🛒 FreshMart: Why Is Our Basket Getting Smaller?
 
-<p align="center">
-  <img src="visuals/freshmart_banner.png" width="900">
-</p>
-
-> A business analysis and Python analytics project investigating why customer spending per visit declined despite increasing store traffic.
+> A business analysis and Python analytics project investigating declining customer spend per visit across a national supermarket chain.
 
 ---
 
-## 📌 Executive Summary
+## 📖 Project Overview
 
-FreshMart Supermarkets experienced a retail paradox:
+FreshMart Supermarkets found itself facing a retail paradox.
 
-✅ More customers visiting stores
+Customer footfall was increasing, yet revenue growth remained stagnant. While more shoppers were visiting stores, leadership suspected that customers were purchasing fewer items and spending less per transaction.
 
-❌ Revenue growth remaining flat
+The executive team needed answers:
 
-❌ Store managers reporting smaller baskets
+> **Are basket sizes actually shrinking, where is this happening, and what is driving the change?**
 
-The business suspected that shoppers were purchasing fewer items per visit, but the underlying drivers were unclear.
-
-This project uses Python, exploratory data analysis, and business analysis techniques to identify the factors contributing to declining basket value and provide data-driven recommendations.
+This project uses data-driven analysis, Python, and business analysis techniques to investigate the factors contributing to declining basket value and identify practical strategies to recover lost revenue.
 
 ---
 
-## 🎯 Business Question
+## 🎯 Business Objective
 
-> If more customers are visiting FreshMart stores, why are they spending less per visit?
+The goal of this project is to determine:
 
----
-
-## 📊 Project Dashboard
-
-### Monthly Basket Value Trend
-
-![Basket Trend](visuals/monthly_basket_trend.png)
+- Whether basket size is genuinely declining
+- Which customer segments are contributing to the decline
+- Which stores and regions are most affected
+- Whether competition and stockouts are impacting customer spending
+- What actions FreshMart should take to improve revenue performance
 
 ---
 
-### Revenue vs Transaction Volume
+## ❓Key Business Questions
 
-![Revenue vs Transactions](visuals/revenue_vs_transactions.png)
+This investigation focuses on answering the following questions:
 
----
-
-### Basket Value by Store Format
-
-![Store Format](visuals/store_format_comparison.png)
-
----
-
-### Impact of Nearby Competitors
-
-![Competitor Impact](visuals/competitor_impact.png)
+- Is basket size falling by spend, item count, or both?
+- Are loyalty and non-loyalty customers behaving differently?
+- Does store format influence basket performance?
+- Are some provinces experiencing larger declines than others?
+- Is competitor activity affecting customer purchasing behaviour?
+- Do stockouts contribute to reduced basket values?
+- What are the most likely root causes of the decline?
 
 ---
 
-## 🔍 Investigation Areas
+## 📊 Dataset Overview
 
-This analysis explores the impact of:
-
-- Customer purchasing behaviour
-- Loyalty membership trends
-- Store format performance
-- Regional performance differences
-- Competitor activity
-- Product availability and stockouts
-- Basket composition changes
-
----
-
-## 🗂 Dataset Overview
+The analysis combines three connected datasets:
 
 | Dataset | Description |
 |----------|-------------|
 | Transactions | Customer purchases and basket values |
-| Stores | Store information and competitor activity |
-| Stockouts | Product availability events |
+| Stores | Store information, formats, provinces, and competitor activity |
+| Stockouts | Product availability and operational events |
 
 ### Data Coverage
 
@@ -90,7 +66,33 @@ This analysis explores the impact of:
 
 ---
 
-## ⚙️ Tech Stack
+## 🔍 Analytical Approach
+
+The project follows a structured Business Analysis framework:
+
+```text
+Business Problem
+       ↓
+Problem Framing
+       ↓
+Data Quality Assessment
+       ↓
+Hypothesis Development
+       ↓
+Data Cleaning
+       ↓
+Exploratory Data Analysis
+       ↓
+Segmentation Analysis
+       ↓
+Root Cause Investigation
+       ↓
+Recommendations
+```
+
+---
+
+## 🛠️ Technology Stack
 
 ### Python
 
@@ -100,36 +102,30 @@ This analysis explores the impact of:
 - Seaborn
 - Jupyter Notebook
 
-### Business Analysis
+### Business Analysis Techniques
 
 - Problem Framing
 - Stakeholder Analysis
 - Hypothesis Testing
+- Trend Analysis
 - Segmentation Analysis
 - Root Cause Analysis
 - Data Storytelling
 
 ---
 
-## 🧠 Analytical Framework
+## 📈 Planned Visualisations
 
-```text
-Business Problem
-        ↓
-Problem Framing
-        ↓
-Data Quality Assessment
-        ↓
-Hypothesis Development
-        ↓
-Exploratory Data Analysis
-        ↓
-Segmentation Analysis
-        ↓
-Root Cause Investigation
-        ↓
-Recommendations
-```
+The project will include visual analyses covering:
+
+- Monthly basket value trends
+- Revenue versus transaction volume
+- Loyalty vs non-loyalty customer behaviour
+- Basket size distribution analysis
+- Store format comparisons
+- Provincial performance comparisons
+- Competitor impact analysis
+- Stockout impact assessment
 
 ---
 
@@ -138,7 +134,6 @@ Recommendations
 ```text
 freshmart-basket-size-analysis/
 
-│
 ├── data/
 │   ├── raw/
 │   └── processed/
@@ -161,42 +156,37 @@ freshmart-basket-size-analysis/
 
 ---
 
-## 🚀 Key Skills Demonstrated
+## ✅ Skills Demonstrated
 
-✅ Business Analysis
-
-✅ Python Data Analysis
-
-✅ Data Cleaning
-
-✅ Exploratory Data Analysis
-
-✅ Customer Segmentation
-
-✅ Retail Analytics
-
-✅ Root Cause Analysis
-
-✅ Data Storytelling
-
-✅ Executive Reporting
+- Business Analysis
+- Python Data Analytics
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Validation
+- Hypothesis Testing
+- Customer Segmentation
+- Retail Analytics
+- Root Cause Analysis
+- Data Storytelling
+- Executive Reporting
 
 ---
 
-## 📈 Expected Outcomes
+## 🚀 Expected Outcomes
 
-The final deliverable will identify:
+The final analysis will identify:
 
-- Whether basket size is genuinely declining
-- Which customer segments are driving the decline
-- The influence of competition and stockouts
-- Opportunities to increase basket value
+- The magnitude of the basket-size decline
+- The customer groups driving the change
+- The impact of competition and stockouts
+- Opportunities to improve basket value
 - Recommended interventions and success metrics
 
 ---
 
-### Author
+## 👤 Author
 
 **Lerato Legodi**
 
-Business Analysis • Data Analytics • Python • SQL • Power BI
+*Business Analysis | Data Analytics | Python | SQL | Power BI*
+
+> Transforming business problems into data-driven insights.
